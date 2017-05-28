@@ -1,6 +1,6 @@
-To restaure the HDMI output, comment the following lines in config.txt:
+To restore the HDMI output, comment the following lines in config.txt:
 
-```
+```bash
 #framebuffer_width=320
 #framebuffer_height=240
 
